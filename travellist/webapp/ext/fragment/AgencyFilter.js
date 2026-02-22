@@ -1,0 +1,25 @@
+sap.ui.define(["sap/ui/model/Filter", "sap/ui/model/FilterOperator"], function(Filter, FilterOperator) {
+    "use strict";
+    return {
+        filterItems: function() {
+            return new Filter({ path: "AgencyID", operator: FilterOperator.EQ, value1: 'F0002' });
+            // switch (sValue) {
+            //     case "0":
+            //             return new Filter({ path: "AgencyID", operator: FilterOperator.LT, value1: 100 });
+            //     case "1":
+            //             return new Filter({
+            //             filters: [
+            //                 new Filter({ path: "AgencyID", operator: FilterOperator.GT, value1: 100 }),
+            //                 new Filter({ path: "AgencyID", operator: FilterOperator.LT, value1: 500 })
+            //             ],
+            //             and: true
+            //         });
+            //     case "2":
+            //             return new Filter({ path: "AgencyID", operator: FilterOperator.GT, value1: 500 });
+            // }
+        },
+        onInit: function() {
+            
+        }
+    };
+});

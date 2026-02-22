@@ -1,0 +1,27 @@
+<core:FragmentDefinition
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m"
+>
+    <!-- <ComboBox
+            id="AgencyID"
+            width="100%"
+            core:require="{handler: 'sap/fe/demo/travellist/ext/fragment/AgencyFilter'}"
+            selectedKey="{path: 'filterValues>', type: 'sap.fe.macros.filter.type.Value', formatOptions: { operator: 'sap.fe.demo.travellist.ext.fragment.AgencyFilter.filterItems' }}"
+        >
+            <items>
+                <core:Item key="0" text="Item1"/>
+                <core:Item key="1" text="Item2"/>
+                <core:Item key="2" text="Item3"/>
+            </items>
+        </ComboBox> -->
+        <!-- core:require="{handler: 'sap/fe/demo/travellist/ext/fragment/AgencyFilter'}" -->
+    <Input
+        id="AgencyID"
+        core:require="{
+                 Value: 'sap/fe/macros/filter/type/Value',
+                 handler: 'sap/fe/demo/travellist/ext/fragment/AgencyFilter'
+             }"
+        showValueHelp="true"
+        value="{ path: 'filterValues>', type: 'Value'}"
+    />
+</core:FragmentDefinition>
